@@ -26,22 +26,22 @@ def page(cls,title,name,items,hdr_item,hdr_date,total):
 <table><tr><th class="i">{hdr_item}</th><th class="p">{"お金" if cls=="rio" else "おかね"}</th>{heads}</tr>{rows}
 <tr class="tot"><td colspan="2">{total}</td><td colspan="31"></td></tr></table></section>'''
 html=f'''<!doctype html><html lang="ja"><meta charset="utf-8"><title>お手伝い表</title><style>
-@page{{size:A4 landscape;margin:10mm}}
+@page{{size:A4 landscape;margin:6mm}}
 *{{box-sizing:border-box}}body{{margin:0;font-family:"Noto Sans CJK JP","Noto Sans JP",sans-serif}}
-.page{{height:186mm;overflow:hidden;page-break-after:always;padding:4mm}}.page:last-child{{page-break-after:auto}}
+.page{{height:196mm;overflow:hidden;page-break-after:always;padding:0 1.5mm}}.page:last-child{{page-break-after:auto}}
 h1{{margin:0;font-size:28pt;text-align:center}}.name{{text-align:right;font-size:14pt;margin:2mm 0}}
 table{{width:100%;border-collapse:collapse;table-layout:fixed}}
 th,td{{border:1.5px solid #333;text-align:center}}
 th{{background:#f3f3f3;font-size:10pt;padding:1mm}}
 th.d{{font-size:8pt;padding:1mm 0;height:11mm}}th.d span{{font-size:7pt;color:#666}}th.we{{background:#e8eefc}}h1 small{{font-size:14pt}}
-th.p{{width:16mm}}th.i{{width:60mm}}td.price{{font-size:11pt;font-weight:bold;color:#d33}}
-td{{height:17mm}}td.item{{text-align:left;padding:0 2mm;font-size:10.5pt;width:52mm}}
+th.p{{width:13mm}}th.i{{width:44mm}}td.price{{font-size:10pt;font-weight:bold;color:#d33}}
+td{{height:20mm}}td.item{{text-align:left;padding:0 2mm;font-size:9.5pt}}
 .sub{{font-size:9pt;color:#555}}
-.tot td{{height:14mm;font-size:14pt;font-weight:bold;text-align:right;padding-right:4mm}}
+.tot td{{height:14mm;font-size:11pt;font-weight:bold;text-align:right;padding-right:4mm}}
 .yo h1{{color:#c2589a}}.yo th{{background:#fde4f1}}.yo th.d{{font-size:8pt}}.yo table,.yo th,.yo td{{border-color:#c2589a}}
-.yo td{{height:26mm}}.yo td.item{{font-size:12pt}}.yo td.price{{font-size:11pt}}.yo th.p{{width:18mm}}.yo th.i{{width:60mm}}th.i{{width:60mm}}.yo th{{font-size:11pt}}
+.yo td{{height:30mm}}.yo td.item{{font-size:10.5pt}}.yo td.price{{font-size:9.5pt}}.yo th.p{{width:15mm}}.yo th.i{{width:44mm}}th.i{{width:44mm}}.yo th{{font-size:11pt}}
 </style>
-{page("rio","お手伝い表","なまえ：りお・なお",rio_items,"お手伝い","日付","ごうけい　　　　　　円")}
-{page("yo","♡ おてつだいひょう ♡","なまえ：よう",yo_items,"おてつだい","ひ","ごうけい　　　　　　えん")}
+{page("rio","お手伝い表","なまえ：りお・なお",rio_items,"お手伝い","日付","ごうけい　　　円")}
+{page("yo","♡ おてつだいひょう ♡","なまえ：よう",yo_items,"おてつだい","ひ","ごうけい　　　えん")}
 </html>'''
 open("otetsudai.html","w").write(html)
