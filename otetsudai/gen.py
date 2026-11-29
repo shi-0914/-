@@ -39,7 +39,7 @@ td{{height:17mm}}td.item{{text-align:left;padding-left:3mm;font-size:15pt;width:
 .yo h1{{color:#c2589a}}.yo th{{background:#fde4f1}}.yo table,.yo th,.yo td{{border-color:#c2589a}}
 .yo td{{height:28mm}}.yo td.item{{font-size:21pt}}.yo td.price{{font-size:17pt}}.yo th.p{{width:30mm}}.yo th{{font-size:14pt}}
 </style>
-{page("rio","お手伝い表","なまえ：りお",rio_items,"お手伝い","日付","ごうけい　　　　　　円")}
+{page("rio","お手伝い表","なまえ：りお・なお",rio_items,"お手伝い","日付","ごうけい　　　　　　円")}
 {page("yo","♡ おてつだいひょう ♡","なまえ：よう",yo_items,"おてつだい","ひ","ごうけい　　　　　　えん")}
 </html>'''
 open("otetsudai.html","w").write(html)
